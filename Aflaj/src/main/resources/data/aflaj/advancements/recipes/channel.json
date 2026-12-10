@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sandstone"
+            ]
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "aflaj:channel"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ingredient",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "aflaj:channel"
+    ]
+  }
+}

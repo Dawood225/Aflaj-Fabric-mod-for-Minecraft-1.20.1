@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "aflaj:channel"
+            ]
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "aflaj:sluice_gate"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "ingredient",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "aflaj:sluice_gate"
+    ]
+  }
+}

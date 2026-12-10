@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"aflaj","version":"${version}","name":"Aflaj","description":"Stone irrigation channels and sluice gates inspired by Omani aflaj.","environment":"*","entrypoints":{"main":["dev.aflaj.Aflaj"]},"mixins":["aflaj.mixins.json"],"depends":{"fabricloader":">=0.15.11","fabric-api":"*","minecraft":"1.20.1","java":">=17"}}

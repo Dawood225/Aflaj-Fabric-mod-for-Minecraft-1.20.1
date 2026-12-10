@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"aflaj_checks","version":"1.1.0","name":"Aflaj integration checks","environment":"*","entrypoints":{"fabric-gametest":["dev.aflaj.test.FlowTests"],"main":["dev.aflaj.test.VillageGenerationCheck"],"client":["dev.aflaj.test.ModelChecks"]},"depends":{"aflaj":"1.1.0","fabric-api":"*"}}

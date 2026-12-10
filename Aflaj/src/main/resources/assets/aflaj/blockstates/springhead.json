@@ -1,0 +1,101 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "aflaj:block/floor"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall"
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 90
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 180
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 270
+      },
+      "when": {
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/spring_pool"
+      },
+      "when": {
+        "active": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_north"
+      },
+      "when": {
+        "active": "true",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_east"
+      },
+      "when": {
+        "active": "true",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_south"
+      },
+      "when": {
+        "active": "true",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_west"
+      },
+      "when": {
+        "active": "true",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/spring"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/spout"
+      },
+      "when": {
+        "active": "true"
+      }
+    }
+  ]
+}

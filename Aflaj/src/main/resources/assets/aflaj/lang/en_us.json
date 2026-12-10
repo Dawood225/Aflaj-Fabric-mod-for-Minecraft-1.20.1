@@ -1,0 +1,8 @@
+{
+  "block.aflaj.springhead": "Falaj Springhead",
+  "block.aflaj.channel": "Falaj Channel",
+  "block.aflaj.sluice_gate": "Sluice Gate",
+  "tip.aflaj.springhead": "Place above still water • Supplies 24 connected sections",
+  "tip.aflaj.channel": "Lay level with farmland • Irrigation reaches 2 blocks",
+  "tip.aflaj.sluice_gate": "Face along the flow to place • Right-click or power to open"
+}

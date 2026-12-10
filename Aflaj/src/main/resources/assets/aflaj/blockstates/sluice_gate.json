@@ -1,0 +1,143 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "aflaj:block/floor"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall"
+      },
+      "when": {
+        "north": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 90
+      },
+      "when": {
+        "east": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 180
+      },
+      "when": {
+        "south": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/wall",
+        "y": 270
+      },
+      "when": {
+        "west": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water"
+      },
+      "when": {
+        "flow": "1|2"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_north"
+      },
+      "when": {
+        "flow": "1|2",
+        "north": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_east"
+      },
+      "when": {
+        "flow": "1|2",
+        "east": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_south"
+      },
+      "when": {
+        "flow": "1|2",
+        "south": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/water_west"
+      },
+      "when": {
+        "flow": "1|2",
+        "west": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/frame"
+      },
+      "when": {
+        "axis": "z"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/open"
+      },
+      "when": {
+        "axis": "z",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/closed"
+      },
+      "when": {
+        "axis": "z",
+        "open": "false"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/frame",
+        "y": 90
+      },
+      "when": {
+        "axis": "x"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/open",
+        "y": 90
+      },
+      "when": {
+        "axis": "x",
+        "open": "true"
+      }
+    },
+    {
+      "apply": {
+        "model": "aflaj:block/closed",
+        "y": 90
+      },
+      "when": {
+        "axis": "x",
+        "open": "false"
+      }
+    }
+  ]
+}

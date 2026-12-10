@@ -1,0 +1,41 @@
+plugins {
+    id 'fabric-loom' version '1.6.12'
+}
+
+version = project.mod_version
+group = 'dev.aflaj'
+base { archivesName = 'aflaj' }
+
+dependencies {
+    minecraft "com.mojang:minecraft:${minecraft_version}"
+    mappings "net.fabricmc:yarn:${yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${fabric_version}"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') { expand(version: project.version) }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(17)
+    withSourcesJar()
+}
+tasks.withType(JavaCompile).configureEach {
+    options.release = 17
+    options.encoding = 'UTF-8'
+}
+
+// Optional integration-test companion. Only the main remapJar belongs in players' mods folders.
+tasks.register('modTestJar', Jar) {
+    archiveClassifier = 'test-dev'
+    from sourceSets.test.output
+}
+
+tasks.register('remapModTestJar', net.fabricmc.loom.task.RemapJarTask) {
+    dependsOn tasks.named('modTestJar')
+    inputFile = tasks.named('modTestJar', Jar).flatMap { it.archiveFile }
+    archiveClassifier = 'test'
+    addNestedDependencies = false
+}
